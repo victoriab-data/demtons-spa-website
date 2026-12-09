@@ -35,3 +35,11 @@ p {
   font-size: 1.1rem;
   color: var(--burgundy);
 }
+
+.logo {
+  width: 220px;
+  max-width: 70%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+clip-path: circle(43%);  margin-bottom: 1rem;
+}
