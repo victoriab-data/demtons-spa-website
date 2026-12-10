@@ -1,45 +1,114 @@
 :root {
-  --burgundy: #8a1550;
-  --fuchsia: #d81b78;
+  --fuchsia: #c2187a;
+  --wine: #5c0f33;
   --blush: #fbe4ee;
-  --gold: #c9973f;
-  --cream: #fffafb;
+  --gold: #c9a24b;
+  --cream: #fffaf6;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   background: var(--cream);
-  color: var(--burgundy);
-  font-family: Georgia, serif;
+  color: var(--wine);
+  font-family: Georgia, 'Times New Roman', serif;
 }
 
-main {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 4rem 1.5rem;
-  text-align: center;
-  border-top: 4px solid var(--gold);
+/* Menu bar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background: white;
+  border-bottom: 2px solid var(--gold);
 }
 
-h1 {
-  font-size: 2.2rem;
-  margin-bottom: 0.5rem;
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   color: var(--fuchsia);
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-p {
-  font-size: 1.1rem;
-  color: var(--burgundy);
+.nav-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  clip-path: circle(46%);
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  color: var(--wine);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-links.open {
+  display: flex;
+}
+
+.nav-links a {
+  color: var(--wine);
+  text-decoration: none;
+}
+
+.nav-links .book-link {
+  background: var(--fuchsia);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+/* Welcome area */
+main {
+  text-align: center;
+  padding: 40px 20px;
 }
 
 .logo {
   width: 220px;
-  max-width: 70%;
-  aspect-ratio: 1 / 1;
+  height: 220px;
   object-fit: cover;
-clip-path: circle(43%);  margin-bottom: 1rem;
+  clip-path: circle(46%);
+}
+
+h1 {
+  color: var(--fuchsia);
+}
+
+/* Bigger screens */
+@media (min-width: 768px) {
+  .menu-button {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    width: auto;
+    flex-direction: row;
+    gap: 24px;
+  }
 }
