@@ -141,3 +141,51 @@ main#home {
 .contact .button {
   display: inline-block;
 }
+
+/* Full price list */
+.price-list {
+  max-width: 700px;
+  margin: 64px auto 0;
+  text-align: left;
+}
+
+.price-list h3 {
+  margin: 0 0 24px;
+  font-size: 1.8rem;
+  font-weight: normal;
+  text-align: center;
+}
+
+.price-list details {
+  margin-bottom: 12px;
+  padding: 0 20px;
+  background: white;
+  border: 1px solid var(--blush);
+  border-radius: 10px;
+}
+
+.price-list summary {
+  padding: 18px 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.price-list ul {
+  margin: 0;
+  padding: 0 0 12px;
+  list-style: none;
+}
+
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--blush);
+}
+
+.price-list li span:last-child {
+  color: var(--fuchsia);
+  white-space: nowrap;
+}

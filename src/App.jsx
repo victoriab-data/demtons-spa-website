@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import logo from './demtons-logo.jpg'
+import PriceList from './PriceList.jsx'
 
 const whatsapp =
   "https://wa.me/2348167015937?text=Hello%20Demton's%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment."
@@ -65,6 +66,7 @@ function App() {
               </article>
             ))}
           </div>
+                    <PriceList />
         </section>
 
         <section id="contact" className="contact">
