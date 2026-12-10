@@ -31,14 +31,16 @@ function App() {
       </header>
 
       <main id="home">
-        <img
-          src={logo}
-          alt="Demton's Spa and Beauty Place logo"
-          className="logo"
-        />
-        <h1>Demton's Spa and Beauty Place</h1>
-        <p>Luxury Skin & Body Wellness</p>
-        <p>Relax • Rejuvenate • Glow</p>
+        <section className="hero">
+          <p className="hero-label">Demton's Spa and Beauty Place</p>
+          <h1>Luxury Skin & Body Wellness</h1>
+          <p className="hero-slogan">Relax • Rejuvenate • Glow</p>
+
+          <div className="hero-buttons">
+            <a href="#book" className="button primary">Book Now</a>
+            <a href="#services" className="button">View Services</a>
+          </div>
+        </section>
       </main>
     </>
   )
