@@ -2,6 +2,9 @@ import { useState } from 'react'
 import './App.css'
 import logo from './demtons-logo.jpg'
 
+const whatsapp =
+  "https://wa.me/2348167015937?text=Hello%20Demton's%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment."
+
 const services = [
   { name: 'Facials', text: 'Care for fresh, glowing skin.', price: '₦20,000' },
   { name: 'Massage', text: 'Unwind and ease body tension.', price: '₦30,000' },
@@ -35,7 +38,7 @@ function App() {
           <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
           <a href="#services" onClick={() => setMenuOpen(false)}>Services</a>
           <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
-          <a href="#book" className="book-link" onClick={() => setMenuOpen(false)}>Book Now</a>
+          <a href={whatsapp} target="_blank" rel="noreferrer" className="book-link" onClick={() => setMenuOpen(false)}>Book Now</a>
         </nav>
       </header>
 
@@ -46,7 +49,7 @@ function App() {
           <p className="hero-slogan">Relax • Rejuvenate • Glow</p>
 
           <div className="hero-buttons">
-            <a href="#book" className="button primary">Book Now</a>
+            <a href={whatsapp} target="_blank" rel="noreferrer" className="button primary">Book Now</a>
             <a href="#services" className="button">View Services</a>
           </div>
         </section>
@@ -62,6 +65,28 @@ function App() {
               </article>
             ))}
           </div>
+        </section>
+
+        <section id="contact" className="contact">
+          <h2>Contact Us</h2>
+          <div className="contact-details">
+            <div>
+              <h3>Visit Us</h3>
+              <p>No. 1 Audu Street, Second Junction, Governor Road, Ikotun, Lagos</p>
+            </div>
+            <div>
+              <h3>Opening Hours</h3>
+              <p>Walk-in: closes 9 PM</p>
+              <p>Mobile services: 24 hours</p>
+            </div>
+            <div>
+              <h3>Reach Us</h3>
+              <p>Call: <a href="tel:+2347083533589">07083533589</a></p>
+              <p>WhatsApp: <a href={whatsapp} target="_blank" rel="noreferrer">08167015937</a></p>
+              <p>Email: <a href="mailto:demtonspa@gmail.com">demtonspa@gmail.com</a></p>
+            </div>
+          </div>
+          <a href={whatsapp} target="_blank" rel="noreferrer" className="button primary">Book on WhatsApp</a>
         </section>
       </main>
     </>
