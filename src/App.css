@@ -56,3 +56,48 @@ main#home {
   background: var(--fuchsia);
   color: white;
 }
+
+/* Service cards */
+.services {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.services h2 {
+  margin: 0 0 40px;
+  color: var(--fuchsia);
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: normal;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  padding: 36px 24px;
+  background: white;
+  border-top: 3px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(92, 15, 51, 0.08);
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 1.4rem;
+}
+
+.card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.card .price {
+  margin-top: 20px;
+  color: var(--fuchsia);
+  font-weight: bold;
+}
