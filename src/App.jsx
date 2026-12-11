@@ -54,6 +54,26 @@ function App() {
             <a href="#services" className="button">View Services</a>
           </div>
         </section>
+        <section id="mobile-spa" className="mobile-spa">
+  <h2>We Come To You</h2>
+  <p>Enjoy your spa treatment wherever you are.</p>
+
+  <div className="mobile-boxes">
+    <div className="mobile-box">
+      <h3>Home Service</h3>
+      <p>Relax and be pampered in your own home.</p>
+    </div>
+    <div className="mobile-box">
+      <h3>Hotel Spa</h3>
+      <p>Staying at a hotel? We bring the spa to you.</p>
+    </div>
+  </div>
+
+  <p>Mobile service: 24 hours • Walk-ins close at 9 PM</p>
+  <a className="mobile-button" href={whatsapp} target="_blank" rel="noreferrer">
+    Book on WhatsApp
+  </a>
+</section>
 
         <section id="services" className="services">
           <h2>Our Services</h2>
@@ -68,6 +88,18 @@ function App() {
           </div>
                     <PriceList />
         </section>
+        <section id="about" className="about">
+  <h2>About Us</h2>
+  <p>
+    Demton's Spa and Beauty Place is a beauty and wellness spa in Ikotun, Lagos.
+    We offer facials, massage, body treatments, nail care, teeth whitening,
+    waxing and more.
+  </p>
+  <p>
+    Visit us at the spa, or book us for home service or hotel spa.
+    Relax • Rejuvenate • Glow.
+  </p>
+</section>
 
         <section id="contact" className="contact">
           <h2>Contact Us</h2>
