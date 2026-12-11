@@ -150,3 +150,27 @@ h1 {
   border-radius: 30px;
   text-decoration: none;
 }
+
+#booking-info {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: center;
+  background: #fdf0f4;
+  border: 2px solid #c9a24b;
+  border-radius: 16px;
+  color: #4a1029;
+}
+
+#booking-info h2 {
+  margin-top: 0;
+  color: #7a1f45;
+}
+
+#booking-info p {
+  margin: 8px 0;
+}
+
+#booking-info strong {
+  color: #c2185b;
+}

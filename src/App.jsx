@@ -3,7 +3,7 @@ import './App.css'
 import logo from './demtons-logo.jpg'
 import PriceList from './PriceList.jsx'
 import BookingInfo from './BookingInfo.jsx'
-
+import BookingForm from './BookingForm.jsx'
 const whatsapp =
   "https://wa.me/2348167015937?text=Hello%20Demton's%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment."
 
@@ -89,6 +89,7 @@ function App() {
           </div>
                     <PriceList />
                     <BookingInfo />
+                    <BookingForm />
         </section>
         <section id="about" className="about">
   <h2>About Us</h2>
