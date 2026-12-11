@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import logo from './demtons-logo.jpg'
 import PriceList from './PriceList.jsx'
+import BookingInfo from './BookingInfo.jsx'
 
 const whatsapp =
   "https://wa.me/2348167015937?text=Hello%20Demton's%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment."
@@ -87,6 +88,7 @@ function App() {
             ))}
           </div>
                     <PriceList />
+                    <BookingInfo />
         </section>
         <section id="about" className="about">
   <h2>About Us</h2>
@@ -111,6 +113,8 @@ function App() {
             <div>
               <h3>Opening Hours</h3>
               <p>Walk-in: closes 9 PM</p>
+              Walk-ins close at 9 PM becomes Walk-ins: 8 AM to 9 PM
+Walk-in: closes 9 PM becomes Walk-in: 8 AM to 9 PM
               <p>Mobile services: 24 hours</p>
             </div>
             <div>
