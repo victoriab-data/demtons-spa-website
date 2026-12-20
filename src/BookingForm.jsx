@@ -1,16 +1,20 @@
 import { useState } from 'react'
-
-const options = [
-  { name: 'Basic Facial', price: 20000 },
-  { name: 'Relaxation Massage', price: 30000 },
-  { name: 'Swedish Massage', price: 35000 },
-  { name: 'Body Scrub', price: 30000 },
-  { name: 'Teeth Whitening', price: 35000 },
-]
+import { priceGroups } from './PriceList.jsx'
 
 function BookingForm() {
   const [choice, setChoice] = useState('')
-  const selected = options.find((item) => item.name === choice)
+
+  // Put all services in one list, without the "+" extras
+  const options = priceGroups.flatMap(([group, items]) =>
+    items
+      .filter(([, price]) => !price.startsWith('+'))
+      .map(([name, price]) => ({ id: `${group}: ${name}`, price }))
+  )
+
+  const selected = options.find((item) => item.id === choice)
+
+  // "20K" becomes 20000, then we take half for the deposit
+  const deposit = selected && (Number(selected.price.match(/\d+/)[0]) * 1000) / 2
 
   return (
     <section id="booking">
@@ -21,15 +25,16 @@ function BookingForm() {
         <select value={choice} onChange={(e) => setChoice(e.target.value)}>
           <option value="">-- Select --</option>
           {options.map((item) => (
-            <option key={item.name} value={item.name}>{item.name}</option>
+            <option key={item.id} value={item.id}>{item.id}</option>
           ))}
         </select>
       </label>
 
       {selected && (
         <p>
-          Price: ₦{selected.price.toLocaleString()} <br />
-          Deposit (50%): ₦{(selected.price / 2).toLocaleString()}
+          Price: {selected.price} <br />
+          Deposit (50%): {selected.price.startsWith('From') && 'from '}
+          ₦{deposit.toLocaleString()}
         </p>
       )}
     </section>

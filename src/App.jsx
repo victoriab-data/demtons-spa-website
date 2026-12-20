@@ -113,9 +113,7 @@ function App() {
             </div>
             <div>
               <h3>Opening Hours</h3>
-              <p>Walk-in: closes 9 PM</p>
-              Walk-ins close at 9 PM becomes Walk-ins: 8 AM to 9 PM
-Walk-in: closes 9 PM becomes Walk-in: 8 AM to 9 PM
+              <p>Walk-in: 8 AM to 9 PM</p>
               <p>Mobile services: 24 hours</p>
             </div>
             <div>

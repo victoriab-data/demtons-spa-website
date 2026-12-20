@@ -1,4 +1,4 @@
-const priceGroups = [
+export const priceGroups = [
   ['Facials', [['Basic', '₦20,000'], ['Dermaplaning', '₦30,000'], ['Anti-aging', '₦30,000'],
     ['Rejuvenating', '₦35,000'], ['Glow', '₦35,000'], ['Acne treatment', 'From ₦35,000']]],
   ['Chemical Peel', [['Knuckle peel (hands)', '₦30,000'], ['Knuckle peel (legs)', '₦30,000'],
