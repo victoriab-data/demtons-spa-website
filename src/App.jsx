@@ -47,7 +47,7 @@ function App() {
       <main id="home">
         <section className="hero">
           <p className="hero-label">Demton's Spa and Beauty Place</p>
-          <h1>Luxury Skin & Body Wellness</h1>
+          <h1>Luxury Skin<br />& Body Wellness</h1>
           <p className="hero-slogan">Relax • Rejuvenate • Glow</p>
 
           <div className="hero-buttons">
