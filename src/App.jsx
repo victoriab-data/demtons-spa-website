@@ -4,16 +4,22 @@ import logo from './demtons-logo.jpg'
 import PriceList from './PriceList.jsx'
 import BookingInfo from './BookingInfo.jsx'
 import BookingForm from './BookingForm.jsx'
+import facials from './assets/facials.png'
+import massage from './assets/massage.png'
+import bodywash from './assets/bodywash.png'
+import nails from './assets/nails.png'
+import teeth from './assets/teeth.png'
+import waxing from './assets/waxing.png'
 const whatsapp =
   "https://wa.me/2348167015937?text=Hello%20Demton's%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment."
 
 const services = [
-  { name: 'Facials', text: 'Care for fresh, glowing skin.', price: '₦20,000' },
-  { name: 'Massage', text: 'Unwind and ease body tension.', price: '₦30,000' },
-  { name: 'Body Wash', text: 'Scrubs, washes and polish for smooth skin.', price: '₦30,000' },
-  { name: 'Manicure & Pedicure', text: 'Neat, pampered hands and feet.', price: '₦5,000' },
-  { name: 'Teeth Care', text: 'Whitening, scaling and polish.', price: '₦35,000' },
-  { name: 'Waxing', text: 'Face and body hair removal.', price: '₦10,000' },
+  { name: 'Facials', image: facials, text: 'Care for fresh, glowing skin.', price: '₦20,000' },
+  { name: 'Massage', image: massage, text: 'Unwind and ease body tension.', price: '₦30,000' },
+  { name: 'Body Wash', image: bodywash, text: 'Scrubs, washes and polish for smooth skin.', price: '₦30,000' },
+  { name: 'Manicure & Pedicure', image: nails, text: 'Neat, pampered hands and feet.', price: '₦5,000' },
+  { name: 'Teeth Care', image: teeth, text: 'Whitening, scaling and polish.', price: '₦35,000' },
+  { name: 'Waxing', image: waxing, text: 'Face and body hair removal.', price: '₦10,000' },
 ]
 
 function App() {
@@ -81,6 +87,7 @@ function App() {
           <div className="cards">
             {services.map((service) => (
               <article key={service.name} className="card">
+<img src={service.image} alt={service.name} className="card-image" />                
                 <h3>{service.name}</h3>
                 <p>{service.text}</p>
                 <p className="price">From {service.price}</p>
