@@ -132,7 +132,7 @@ function App() {
             </div>
             <div>
               <h3>Reach Us</h3>
-              <p>Call: <a href="tel:+2347083533589">07083533589</a></p>
+              <p>Call: <a href="tel:+2348167015937">08167015937</a> / <a href="tel:+2348144074843">08144074843</a></p>
               <p>WhatsApp: <a href={whatsapp} target="_blank" rel="noreferrer">08167015937</a></p>
               <p>Email: <a href="mailto:demtonspa@gmail.com">demtonspa@gmail.com</a></p>
             </div>
