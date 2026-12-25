@@ -364,3 +364,27 @@ html {
 .hero {
   padding-top: 120px;
 }
+
+/* Phone: picture on top, words below */
+@media (max-width: 700px) {
+  .hero {
+    min-height: 0;
+    padding: 350px 6% 50px;
+    background-color: #460826;
+    background-image:
+      linear-gradient(180deg, rgba(70, 8, 38, 0) 70%, #460826 100%),
+      url('./assets/hero.png');
+    background-size: 100% 360px, auto 360px;
+    background-position: center top, 70% top;
+    background-repeat: no-repeat;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    margin: 14px 0;
+  }
+
+  .hero .hero-label {
+    letter-spacing: 2px;
+  }
+}
