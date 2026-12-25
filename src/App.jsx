@@ -4,6 +4,7 @@ import logo from './demtons-logo.jpg'
 import PriceList from './PriceList.jsx'
 import BookingInfo from './BookingInfo.jsx'
 import BookingForm from './BookingForm.jsx'
+import Welcome from './Welcome.jsx'
 import facials from './assets/facials.png'
 import massage from './assets/massage.png'
 import bodywash from './assets/bodywash.png'
@@ -27,6 +28,7 @@ function App() {
 
   return (
     <>
+      <Welcome />    
       <header className="navbar">
         <a href="#home" className="nav-brand">
           <img src={logo} alt="Demton's Spa logo" className="nav-logo" />
