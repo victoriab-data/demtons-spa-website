@@ -112,7 +112,12 @@ function App() {
 </section>
 
         <section id="contact" className="contact">
-          <h2>Contact Us</h2>
+          <h2>Contact Us</h2><p>
+  A deposit is paid by bank transfer.
+  We send account details only from our WhatsApp, 08167015937.
+  We never ask for your PIN, OTP or card details.
+</p>
+          
           <div className="contact-details">
             <div>
               <h3>Visit Us</h3>
